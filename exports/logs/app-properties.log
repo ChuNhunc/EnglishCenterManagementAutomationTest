@@ -1,0 +1,70 @@
+[INFO] 17-06-2025 07:52:35 [main] LogUtils - Chạy testcase Login thành công
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Nhập username: manager01
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Nhập username thành công: manager01
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Nhập password: a123456
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Nhâp password thành công: a123456
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:52:37 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:52:38 [main] LogUtils - Test case passed: User successfully logged in.
+[INFO] 17-06-2025 07:52:38 [main] LogUtils - Kết thúc testcase Login thành công
+--------------------------------------------------
+[INFO] 17-06-2025 07:52:41 [main] LogUtils - Chạy testcase Login khi bỏ trống password
+[INFO] 17-06-2025 07:52:41 [main] LogUtils - Nhập username: manager01
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Nhập username thành công: manager01
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Nhập password: 
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Nhâp password thành công: 
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Test case passed: Blank error message được hiển thị.
+[INFO] 17-06-2025 07:52:43 [main] LogUtils - Kết thúc testcase Login khi bỏ trống password
+--------------------------------------------------
+[INFO] 17-06-2025 07:52:46 [main] LogUtils - Chạy testcase Login khi bỏ trống username
+[INFO] 17-06-2025 07:52:47 [main] LogUtils - Nhập username: 
+[INFO] 17-06-2025 07:52:47 [main] LogUtils - Nhập username thành công: 
+[INFO] 17-06-2025 07:52:47 [main] LogUtils - Nhập password: a123456
+[INFO] 17-06-2025 07:52:48 [main] LogUtils - Nhâp password thành công: a123456
+[INFO] 17-06-2025 07:52:48 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:52:48 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:52:48 [main] LogUtils - Test case passed: Blank error message được hiển thị.
+[INFO] 17-06-2025 07:52:48 [main] LogUtils - Kết thúc testcase Login khi bỏ trống username
+--------------------------------------------------
+[INFO] 17-06-2025 07:52:50 [main] LogUtils - Chạy testcase Login khi bỏ trống username và password
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Nhập username: 
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Nhập username thành công: 
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Nhập password: 
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Nhâp password thành công: 
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Test case passed: Blank error message được hiển thị.
+[INFO] 17-06-2025 07:52:52 [main] LogUtils - Kết thúc testcase Login khi bỏ trống username và password
+--------------------------------------------------
+[INFO] 17-06-2025 07:52:54 [main] LogUtils - Chạy testcase Login khi nhập sai password
+[INFO] 17-06-2025 07:52:56 [main] LogUtils - Nhập username: manager01
+[INFO] 17-06-2025 07:52:56 [main] LogUtils - Nhập username thành công: manager01
+[INFO] 17-06-2025 07:52:56 [main] LogUtils - Nhập password: 123456
+[INFO] 17-06-2025 07:52:56 [main] LogUtils - Nhâp password thành công: 123456
+[INFO] 17-06-2025 07:52:56 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:52:57 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:52:58 [main] LogUtils - Test case passed: Authentication error message được hiển thị.
+[INFO] 17-06-2025 07:52:58 [main] LogUtils - Kết thúc testcase Login khi nhập sai password
+--------------------------------------------------
+[INFO] 17-06-2025 07:53:00 [main] LogUtils - Chạy testcase Login khi nhập sai username
+[INFO] 17-06-2025 07:53:00 [main] LogUtils - Nhập username: manager
+[INFO] 17-06-2025 07:53:02 [main] LogUtils - Nhập username thành công: manager
+[INFO] 17-06-2025 07:53:02 [main] LogUtils - Nhập password: a123456
+[INFO] 17-06-2025 07:53:02 [main] LogUtils - Nhâp password thành công: a123456
+[INFO] 17-06-2025 07:53:02 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:53:02 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:53:03 [main] LogUtils - Test case passed: Authentication error message được hiển thị.
+[INFO] 17-06-2025 07:53:03 [main] LogUtils - Kết thúc testcase Login khi nhập sai username
+--------------------------------------------------
+[INFO] 17-06-2025 07:53:05 [main] LogUtils - Chạy testcase Login khi nhập sai username và password
+[INFO] 17-06-2025 07:53:05 [main] LogUtils - Nhập username: abcdef
+[INFO] 17-06-2025 07:53:07 [main] LogUtils - Nhập username thành công: abcdef
+[INFO] 17-06-2025 07:53:07 [main] LogUtils - Nhập password: 123456
+[INFO] 17-06-2025 07:53:07 [main] LogUtils - Nhâp password thành công: 123456
+[INFO] 17-06-2025 07:53:07 [main] LogUtils - Click login buttonBy.id: login-btn
+[INFO] 17-06-2025 07:53:07 [main] LogUtils - Click login button thành công
+[INFO] 17-06-2025 07:53:08 [main] LogUtils - Test case passed: Authentication error message được hiển thị.
+[INFO] 17-06-2025 07:53:08 [main] LogUtils - Kết thúc testcase Login khi nhập sai username và password
+--------------------------------------------------
